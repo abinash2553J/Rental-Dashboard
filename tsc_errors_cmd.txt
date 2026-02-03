@@ -1,0 +1,11 @@
+src/app/App.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/DashboardPage.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/app/components/ElectricityPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/ExpensesPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/ExpensesPage.tsx(80,9): error TS6133: 'getCategoryIcon' is declared but its value is never read.
+src/app/components/PaymentsPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/PropertiesPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/PropertiesPage.tsx(8,1): error TS6192: All imports in import declaration are unused.
+src/app/components/ReportsPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/components/TenantsPage.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/app/context/DataContext.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
